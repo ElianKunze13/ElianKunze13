@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **ElianKunze13/ElianKunze13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -16,26 +15,30 @@ Here are some ideas to get you started:
 -->
 # Hola, soy Elian Kunze 👋
 
-Desarrollador apasionado por crear soluciones eficientes y aprender nuevas tecnologías.
+## 😄 Sobre mí
+- Interés en: desarrollo web, automatización y testing QA
+- Actualmente aprendiendo: phyton, javascript y react
+- Buscando colaborar en proyectos reales
 
-## 🚀 Sobre mí
-- Interés especial en: desarrollo web, automatización y testing QA
-- Actualmente aprendiendo: phyton y react
-- Buscando colaborar en proyectos de código abierto
-
-## 🛠️ Tecnologías
+## 🛠️ Habilidades
 - Lenguajes: Java, TypeScript
 - Frontend: HTML, CSS, Angular
-- Backend: Springboots
+- Backend: Springboot
 - Herramientas: Git, GitHub, Docker, VS Code, IntellijIDEA
 
-## 📂 Repositorios destacados
---A DEFINIR --
-<!--
-- [Proyecto 1](URL) – breve descripción
-- [Proyecto 2](URL) – breve descripción
-- [Proyecto 3](URL) – breve descripción
+## 📂 Repos destacados
 
+- [TP Gestion-De-Proy](https://github.com/ElianKunze13/FORK_GestProy_TP.git) – 
+- [Web Portofolio-Digital](https://github.com/ElianKunze13/ProyEK-FRONTEND-.git) – 
+- [Web Mascotas-Perdidas](https://github.com/ElianKunze13/EncuentraTuMascota-FrontEnd.git) – 
+
+## 🔭 I’m currently working on ...
+- [Web E-commerce](https://github.com/ElianKunze13/Mercado_E_commerce-FRONT-.git) –
+- [Proy Tablero](https://github.com/ElianKunze13/ProtFuncional_BlockNotas.git) – 
+- [Web Concesionaria](https://github.com/ElianKunze13/Proy-Concesionaria-FRONT.git) – 
+
+
+<!--
 ## 📫 Contacto
 - LinkedIn: https://linkedin.com/in/tuusuario
 - Email: tuemail@example.com-->
